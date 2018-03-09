@@ -1,0 +1,12 @@
+Urls that need to be implemented 
+- Batch
+    - Class: @RequestMapping(value = "/api/v1/Batches/")
+        - getAllBatches: @GetMapping(value = "All”)
+        - getPastBatches: @GetMapping(value = "Past”)
+        - getFutureBatches: @GetMapping(value = "Future”)
+        - getBatchInProgress: @GetMapping(value = "InProgress”)
+        - getAllBatchesInProgress: @GetMapping(value = "AllInProgress”)
+        - updateUser: @PostMapping(value = "Edit”)
+        - getBatchById: @GetMapping(value = "ById”)
+        - updateBatch: @PostMapping(value = "UpdateBatch”)
+        - getAllBatchTypes: @GetMapping(value = "BatchTypes”)
